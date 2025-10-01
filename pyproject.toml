@@ -1,0 +1,16 @@
+[tool.poetry]
+name = "flask-test"
+version = "0.1.0"
+description = ""
+authors = ["Kenta Fukuhara <105337464+KAkikakuFukuhara@users.noreply.github.com>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = ">=3.8, <3.10"
+flask = "<3.1"
+flask-sqlalchemy = "^3.1.1"
+
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
